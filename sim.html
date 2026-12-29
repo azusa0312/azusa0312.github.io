@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>光之戰士練習場</title>
+    <meta name="description" content="FF14 副本 3D 機制練習場" />
+    <meta name="theme-color" content="#2a2623" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="index.html"><img src="icon.svg" alt="" />光之戰士練習場</a>
+      <nav>
+        <a href="index.html#duties">副本練習</a>
+        <a href="index.html#tools">工具</a>
+        <a href="index.html#guide">練習方式</a>
+      </nav>
+      <a class="btn tip" id="tip" href="https://payment.opay.tw/Broadcaster/Donate/9E6A1EDD4EDC9266059EF75BE95BB3C2" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10.5h1.5a2.5 2.5 0 0 1 0 5H17M8 3.5q-1.2 1.2 0 2.5M12.5 3.5q-1.2 1.2 0 2.5" /></svg>請我喝咖啡
+      </a>
+    </header>
+
+    <main class="wrap" id="sim">
+      <p class="crumb"><a href="index.html">首頁</a><span>／</span><a id="crumbGroup"></a></p>
+      <h1 id="name"></h1>
+      <p class="en" id="en" lang="en"></p>
+
+      <div id="player">
+        <img id="poster" alt="" />
+        <div id="start">
+          <fieldset id="roles">
+            <legend>選擇職能</legend>
+            <div id="roleBtns"></div>
+          </fieldset>
+          <button class="btn main" id="go" type="button">開始練習</button>
+        </div>
+        <div id="stage"></div>
+      </div>
+      <div class="acts tools">
+        <button class="btn" id="stop" type="button" hidden>結束</button>
+        <button class="btn" id="full" type="button" hidden>全螢幕</button>
+        <a class="btn" id="tab" target="_blank" rel="noopener">在新分頁開啟</a>
+        <a class="btn" id="old">舊版</a>
+      </div>
+
+      <div class="cols">
+        <section>
+          <h2>內容</h2>
+          <p id="text"></p>
+          <ul id="mechs" class="mechs"></ul>
+          <h2>操作</h2>
+          <dl id="keys"></dl>
+        </section>
+        <aside>
+          <h2>資訊</h2>
+          <dl id="facts"></dl>
+        </aside>
+      </div>
+
+      <section>
+        <h2 id="moreTitle">其他練習</h2>
+        <div class="grid" id="more"></div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <p>玩家自製的非官方練習工具，與 SQUARE ENIX 無關。<br />FINAL FANTASY XIV © SQUARE ENIX</p>
+        <a href="https://github.com/azusa0312">GitHub：azusa0312</a>
+      </div>
+    </footer>
+
+    <script src="sims.js"></script>
+    <script src="site.js"></script>
+    <script src="sim.js"></script>
+  </body>
+</html>

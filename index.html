@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>光之戰士練習場</title>
+    <meta name="description" content="FF14 副本 3D 機制練習場合集：M9S、護鎖刃龍、永遠之暗、極澤蓮尼亞、極青龍，還有記憶盤與多人開箱。" />
+    <meta property="og:title" content="光之戰士練習場" />
+    <meta property="og:description" content="FF14 副本 3D 機制練習場合集，開瀏覽器就能練。" />
+    <meta property="og:image" content="https://azusa0312.github.io/img/m9s.jpg" />
+    <meta name="theme-color" content="#2a2623" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="index.html"><img src="icon.svg" alt="" />光之戰士練習場</a>
+      <nav>
+        <a href="index.html#duties">副本練習</a>
+        <a href="index.html#tools">工具</a>
+        <a href="index.html#guide">練習方式</a>
+      </nav>
+      <a class="btn tip" id="tip" href="https://payment.opay.tw/Broadcaster/Donate/9E6A1EDD4EDC9266059EF75BE95BB3C2" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10.5h1.5a2.5 2.5 0 0 1 0 5H17M8 3.5q-1.2 1.2 0 2.5M12.5 3.5q-1.2 1.2 0 2.5" /></svg>請我喝咖啡
+      </a>
+    </header>
+
+    <main>
+      <section class="hero" id="preview" aria-label="副本預覽">
+        <div id="art" aria-hidden="true"></div>
+        <div class="wrap">
+          <h1>FF14 副本 3D 練習場</h1>
+          <div id="info" aria-live="polite"></div>
+          <fieldset id="roles">
+            <legend>選擇職能</legend>
+            <div id="roleBtns"></div>
+          </fieldset>
+          <div class="acts">
+            <a class="btn main" id="go"></a>
+            <a class="btn" id="moreInfo">詳細介紹</a>
+          </div>
+          <div id="thumbs" role="group" aria-label="選擇要預覽的副本"></div>
+        </div>
+      </section>
+
+      <section class="wrap" id="duties">
+        <h2>副本練習</h2>
+        <div class="grid" id="dutyGrid"></div>
+      </section>
+
+      <section class="band" id="guide">
+        <div class="wrap">
+          <h2>練習方式</h2>
+          <ol class="steps">
+            <li><h3>選職能</h3><p>MT 到 D4 都能選，站位和分組會跟著換。全程或單一機制都可以練。</p></li>
+            <li><h3>跟著隊伍跑</h3><p>另外 7 人由 NPC 照攻略走位，你只控制自己。金色圈會提示現在該站哪。</p></li>
+            <li><h3>看失敗原因</h3><p>站錯會立刻停下，用中文說明是誰、哪裡錯了，按一下就能重來。</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="wrap" id="tools">
+        <h2>工具與小遊戲</h2>
+        <div class="grid two" id="toolGrid"></div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <p>玩家自製的非官方練習工具，與 SQUARE ENIX 無關。<br />FINAL FANTASY XIV © SQUARE ENIX</p>
+        <a href="https://github.com/azusa0312">GitHub：azusa0312</a>
+      </div>
+    </footer>
+
+    <script src="sims.js"></script>
+    <script src="site.js"></script>
+    <script src="home.js"></script>
+  </body>
+</html>
