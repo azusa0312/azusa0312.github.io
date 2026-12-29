@@ -62,14 +62,17 @@ function start() {
   f.addEventListener('load', () => {
     if (s.roles) applyRole(f);
     f.classList.add('on');
+    $('player').classList.remove('loading');
     f.contentWindow.focus();
   });
   $('stage').replaceChildren(f);
+  $('player').classList.add('loading');
   setPlaying(true);
   $('player').scrollIntoView({ block: 'center', behavior: 'smooth' });
 }
 function stop() {
   $('stage').replaceChildren();
+  $('player').classList.remove('loading');
   setPlaying(false);
   renderFacts();
 }

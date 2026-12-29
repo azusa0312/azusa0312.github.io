@@ -123,6 +123,7 @@ legend { padding: 0; margin-bottom: 8px; }
 #roleBtns button[aria-pressed='true'] { filter: none; box-shadow: 0 0 0 2px var(--lit), 0 0 16px #ffc66a99; }
 #stage iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; opacity: 0; transition: opacity 0.4s; }
 #stage iframe.on { opacity: 1; }
+#player.loading::after { content: '載入中…'; position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); padding: 8px 22px; border: 1px solid var(--trim); border-radius: 20px; background: #14100ee6; }
 .tools { margin-top: 16px; }
 
 .cols { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 48px; margin-block: 44px 56px; }
