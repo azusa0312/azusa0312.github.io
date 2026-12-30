@@ -8,7 +8,7 @@ const dl = (rows) => rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>
 document.title = `${s.name}｜光之戰士練習場`;
 $('crumbGroup').textContent = isTool ? '工具與小遊戲' : '副本練習';
 $('crumbGroup').href = isTool ? 'index.html#tools' : 'index.html#duties';
-$('name').textContent = s.name;
+$('name').innerHTML = s.name + wipTag(s);
 $('en').textContent = s.en;
 $('text').textContent = s.text;
 $('poster').src = `img/${s.id}.jpg`;

@@ -3,7 +3,7 @@ let cur = SIMS.find((s) => s.id === store.get('hub-last')) || SIMS[0];
 
 $('art').innerHTML = SIMS.map((s) => `<img data-id="${s.id}" alt="" />`).join('');
 $('thumbs').innerHTML = SIMS.map(
-  (s) => `<button type="button" data-id="${s.id}"><span class="pic"><img src="img/${s.id}.jpg" alt="" /></span>${s.name}</button>`,
+  (s) => `<button type="button" data-id="${s.id}"><span class="pic"><img src="img/${s.id}.jpg" alt="" />${wipTag(s)}</span>${s.name}</button>`,
 ).join('');
 
 function renderButtons() {
@@ -26,7 +26,7 @@ function show(s) {
     if (on) $('thumbs').scrollTo({ left: b.offsetLeft - $('thumbs').offsetLeft - ($('thumbs').clientWidth - b.offsetWidth) / 2, behavior: 'smooth' });
   }
   const n = s.stats ? record(s).clears : 0;
-  $('info').innerHTML = `<span class="meta"><b class="${s.group}">${GROUPS[s.group]}</b>Lv. ${s.level}　版本 ${s.patch}${n ? `<em>通過 ${n} 次</em>` : ''}</span>
+  $('info').innerHTML = `<span class="meta"><b class="${s.group}">${GROUPS[s.group]}</b>${wipTag(s)}Lv. ${s.level}　版本 ${s.patch}${n ? `<em>通過 ${n} 次</em>` : ''}</span>
     <h2>${s.name}</h2><p class="en" lang="en">${s.en}</p><p>${s.text}</p>
     <ul class="mechs">${s.mechs.map((m) => `<li>${m}</li>`).join('')}</ul>`;
   $('roles').hidden = !s.roles;

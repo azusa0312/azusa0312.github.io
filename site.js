@@ -16,12 +16,14 @@ function record(s) {
   }
 }
 
+const wipTag = (s) => (s.wip ? '<b class="wip">製作中</b>' : '');
+
 function cardHtml(s) {
   const n = s.stats ? record(s).clears : 0;
   return `<a class="card" href="sim.html?id=${s.id}">
     <span class="pic"><img src="img/${s.id}.jpg" alt="" loading="lazy" /></span>
     <span class="body">
-      <span class="meta"><b class="${s.group}">${GROUPS[s.group]}</b>版本 ${s.patch}${n ? `<em>通過 ${n} 次</em>` : ''}</span>
+      <span class="meta"><b class="${s.group}">${GROUPS[s.group]}</b>${wipTag(s)}版本 ${s.patch}${n ? `<em>通過 ${n} 次</em>` : ''}</span>
       <strong>${s.name}</strong>
       <span class="txt">${s.text}</span>
     </span>

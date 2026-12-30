@@ -86,6 +86,10 @@ main > section:not(.hero) h2 { margin-bottom: 24px; }
 .meta b.savage { background: #8e3b9c; }
 .meta b.trial { background: #a8372c; }
 .meta b.tool { background: #2f7480; }
+.meta b.wip, #thumbs .wip, #name .wip { background: #e2b04a; color: #2b1c05; font-weight: 700; text-shadow: none; }
+#thumbs .pic { position: relative; }
+#thumbs .wip { position: absolute; top: 5px; left: 5px; padding: 1px 7px; border-radius: 4px; font-size: 13px; line-height: 1.5; }
+#name .wip { display: inline-block; margin-left: 14px; padding: 5px 12px; border-radius: 5px; font: 700 17px/1.2 'Noto Sans TC', 'Microsoft JhengHei', sans-serif; vertical-align: middle; }
 .meta em { margin-left: auto; font-style: normal; color: var(--lit); }
 .card strong { font: 900 22px/1.3 var(--serif); }
 .txt { font-size: 15px; color: var(--soft); }

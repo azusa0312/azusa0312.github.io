@@ -3,6 +3,7 @@
  *   stats  該模擬器在 localStorage 存成績用的名稱（沒有就不寫）
  *   roles  true 代表進場時會套用玩家選的職能
  *   keys   操作按鍵，[按鍵, 作用]
+ *   wip    true 代表還在製作，名稱旁會標「製作中」（做好後刪掉這行）
  *   pair   搭配使用的另一個項目（id）
  * 首頁的卡片順序就是這裡的順序，第一筆副本會用大卡片。 */
 const SITE = 'https://azusa0312.github.io/';
@@ -20,6 +21,7 @@ const SIMS = [
     stats: 'm9s-stats',
     roles: true,
     name: 'M9S 致命美人',
+    wip: true,
     en: 'AAC Heavyweight M1 (Savage)',
     level: 100,
     patch: '7.4',
